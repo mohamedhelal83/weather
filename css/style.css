@@ -1,0 +1,37 @@
+.navbar{
+  background-color: #1E202B !important;
+}
+.main-header{
+    background-image: url(../images/banner.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.search-input-container .search-input{
+  width: 100%;
+  padding-right: 40px;
+  height: 40px;
+  box-sizing: border-box;
+  background-color: black;
+  border-radius: 60px;
+  font-size: 1.3rem;
+  color: #fff;
+}
+.search-input::placeholder{
+   color: #fff;
+   opacity: .7;  
+}
+.input-button {
+  position: absolute;
+  right: 30px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 30px;
+  padding: 0 10px;
+  border: none;
+  background-color:#009AD8;
+  color: white;
+  cursor: pointer;
+  border-radius: 30px;
+   font-size: 1rem;
+}

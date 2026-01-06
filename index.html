@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="#">
+    <meta name="author" content="#">
+    <title>standard</title>
+     <!-- sweet alert  -->
+    <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11.22.0/dist/sweetalert2.min.css"
+    rel="stylesheet">
+    <!-- <link rel="shortcut icon" href="favicon.ico" type="image/x-icon"> -->
+    <!-- fontawosme  -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- bootstrap  -->
+     <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- my style  -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- media query  -->
+    <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+    <!--start navbar  -->
+     <nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container d-flex justify-content-between align-items-center">
+  <div class=" w-25 d-flex">
+    <img src="images/logo@2x.png"class="mx-2 w-25"/>
+    <a href="#" class="navbar-brand text-white d-flex flex-column">Weather
+    <span class="fs-6 text-white-50">tagline goes here</span></a>
+  </div>
+  <button class="navbar-toggler border-0" type="button"
+  data-bs-toggle="collapse"
+  data-bs-target="#mainNav"
+  aria-controls="mainNav"
+  aria-expanded="false"
+  aria-label="Toggle navigation">
+
+  <span class="navbar-toggler-icon"></span>
+</button>
+  <div class="links collapse navbar-collapse justify-content-end" id="mainNav">
+     <ul class="navbar-nav  gap-3">
+       <li class="nav-item">
+        <a class="nav-link text-white active" aria-current="page" href="#">Home</a>
+      </li>
+        <li class="nav-item">
+        <a class="nav-link text-white" href="#">News</a>
+      </li>
+       <li class="nav-item">
+        <a class="nav-link text-white" href="#">Live Cameras</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-white" href="#">Photos</a>
+      </li>
+       <li class="nav-item">
+        <a class="nav-link text-white" href="#">Contact</a>
+      </li>
+    </ul>
+  </div>
+  </div>
+</nav>
+<!-- end navbar  -->
+      <main>
+       <header class="main-header min-vh-100 ">
+       <div class="container-fluid d-flex justify-content-center align-items-start mx-auto">
+        <div class="search-input-container w-75 my-4 p-4 position-relative text-white">
+        <input type="text" class=" form-control search-input p-4" id="searchInput" placeholder="find your location...">
+        <button class=" input-button btn btn-success px-4 me-2">find</button>
+        </div>
+       </div>
+       <div class="container">
+        <div class="row g-0">
+          <!-- today -->
+          <div class=" item col-md-4 m-0 rounded-3">
+            <div class="card h-100">
+                  <div class="card-header py-2 px-3 bg-black text-white d-flex justify-content-between" id="today-date">
+              <h3 class="my-auto" id="day-name">sunday</h3>
+            <span class="fs-3">
+              <span id="date-Number">30</span>
+              <span id="date-month">may</span>
+            </span>
+             </div>
+            <div class="card-body bg-black text-white bg-opacity-75 text-start px-3 py-3 pt-5" id="today-info">
+              <p class="fs-2" id="today-location">Cairo</p>
+              <div class="d-flex justify-content-between align-items-center">
+              <span class="fs-3 fw-bolder">
+                <span class="px-2 " id="today-temp">20</span>
+                <span><sup>O</sup>C</span>
+              </span>
+              <img class="" id="today-condation-img" src="images/icon-umberella.png" alt="today weather"/>
+            </div>
+            <p id="today-condation-text" class="fs-6">Sunny</p>
+            <div class="card-title d-flex  p-3">
+            <span class="px-2 me-3">
+              <img class="" src="images/icon-umberella.png"/>
+              <span id="humidity">20</span>
+            </span>
+               <span class="px-2 me-3">
+              <img class="" src="images/icon-wind.png"/>
+              <span id="wind">30 km/h</span>
+            </span>
+             <span class="px-2 me-3">
+              <img class="" src="images/icon-compass.png"/>
+              <span id="wind-direction">NNE</span>
+            </span>
+            </div>
+            </div>
+            </div>            
+            </div>
+            <!-- tomorrow  -->
+            <div class=" item col-md-4 m-0">
+              <div class="card h-100 ">
+                        <div class=" py-3 text-center card-header bg-black text-white " id="tomorrow-date">
+              <h4 class="text-center my-auto tomorrow-day">koko</h4>
+            </div>
+            <div class="card-body  bg-black text-white bg-opacity-75 text-center py-4 p-3 pt-5" id="tomorrow">
+             <img class="next-condation-img" src="images/icon-umberella.png" alt="rain"/>
+             <h3>
+               <span class="next-max-temp"></span>
+               <p><sup>O</sup>C</p>
+             </h3>
+              <p class="fs-3">
+                <span class="px-2 next-min-temp">20</span>
+                <span><sup>O</sup>C</span>
+              </p>
+              <p class="next-condation-text">partly cloudy</p>
+            </div>
+              </div>
+
+           </div>
+              <!-- after Tomorrow  -->
+               <div class=" item col-md-4 m-0">
+                <div class="card h-100 ">
+                          <div class=" py-3 text-center card-header bg-black text-white " id="after-tomorrow-date">
+              <h4 class="text-center my-auto tomorrow-day">koko</h4>
+            </div>
+            <div class="card-body  bg-black text-white bg-opacity-75 text-center py-4 p-3 pt-5" id="after-tomorrow">
+             <img class="next-condation-img" src="images/icon-umberella.png" alt="rain"/>
+             <h3>
+               <span class="next-max-temp"></span>
+               <p><sup>O</sup>C</p>
+             </h3>
+              <p class="fs-3">
+                <span class="px-2 next-min-temp">20</span>
+                <span><sup>O</sup>C</span>
+              </p>
+              <p>partly cloudy</p>
+            </div>
+                </div>
+
+           </div>
+            </div>
+            </div>
+        </div>
+       </div>
+       </header> 
+      </main>
+       
+
+       
+       <!-- sweet alert  -->
+ <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.22.0/dist/sweetalert2.all.min.js">
+ </script>  
+<!-- bundle  -->
+ <script src="js/bootstrap.bundle.min.js"></script> 
+ <!-- index.js  -->
+ <script src="js/index.js"></script> 
+</body>
+</html>
